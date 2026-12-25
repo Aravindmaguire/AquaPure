@@ -1,0 +1,135 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function owner(uid) { return request.auth != null && request.auth.uid == uid; }
+    function profile(uid) { return get(/databases/$(database)/documents/users/$(uid)).data; }
+    function approved(p) { return p.role == 'dealer' && p.dealerStatus == 'approved'; }
+    function text(value, max) { return value is string && value.size() > 0 && value.size() <= max; }
+    function address(d) { return text(d.address, 400) && text(d.city, 100); }
+    function signup(uid, d) {
+      return d.keys().hasOnly(['id','name','email','phone','role','address','city','businessName','gstNumber','isSimulated','dealerStatus'])
+        && d.id == uid && d.email == request.auth.token.email && d.isSimulated == false
+        && d.role == 'customer' && text(d.name,100) && text(d.phone,24) && address(d)
+        && ((d.dealerStatus == 'none' && d.businessName == null && d.gstNumber == null)
+          || (d.dealerStatus == 'pending' && text(d.businessName,150)
+            && (d.gstNumber == null || (d.gstNumber is string && d.gstNumber.size() <= 15))));
+    }
+    // Only trusted project operators can write the administrator allowlist.
+    function admin() {
+      return request.auth != null
+        && exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+        && get(/databases/$(database)/documents/admins/$(request.auth.uid)).data.active == true;
+    }
+    match /admins/{uid} { allow get: if owner(uid); }
+
+    function catalogPair(sku) {
+      let retail = getAfter(/databases/$(database)/documents/products/$(sku)).data;
+      let dealer = getAfter(/databases/$(database)/documents/dealerProducts/$(sku)).data;
+      return retail.id == sku && !('wholesalePriceInr' in retail)
+        && dealer.diff(retail).affectedKeys().hasOnly(['wholesalePriceInr'])
+        && text(retail.name, 180) && text(retail.description, 3000)
+        && retail.stockQuantity is int && retail.stockQuantity >= 0 && retail.stockQuantity <= 1000000
+        && retail.retailPriceInr is number && retail.retailPriceInr <= 100000000
+        && dealer.wholesalePriceInr is number && dealer.wholesalePriceInr > 0
+        && dealer.wholesalePriceInr < retail.retailPriceInr;
+    }
+    function editCatalog(sku) {
+      return admin() && request.resource.data.diff(resource.data).affectedKeys()
+        .hasOnly(['name','description','retailPriceInr','wholesalePriceInr','stockQuantity'])
+        && catalogPair(sku);
+    }
+    match /products/{sku} {
+      allow read: if request.auth != null;
+      allow update: if editCatalog(sku);
+    }
+    match /dealerProducts/{sku} {
+      allow read: if admin() || (request.auth != null && approved(profile(request.auth.uid)));
+      allow update: if editCatalog(sku);
+    }
+    function validLine(line,sku,dealer) {
+      let p = dealer ? get(/databases/$(database)/documents/dealerProducts/$(sku)).data
+                     : get(/databases/$(database)/documents/products/$(sku)).data;
+      return line.quantity is int && line.quantity > 0 && line.quantity <= p.stockQuantity
+        && sku == p.id && line == {
+          'productId':sku, 'productName':p.name, 'imagePath':p.imagePath,
+          'unitPriceInr':dealer ? p.wholesalePriceInr : p.retailPriceInr,
+          'retailPriceInr':p.retailPriceInr, 'quantity':line.quantity
+        };
+    }
+    function validPin(d) {
+      return !d.keys().hasAny(['latitude','longitude']) ||
+        (d.latitude is number && d.latitude >= -90 && d.latitude <= 90
+          && d.longitude is number && d.longitude >= -180 && d.longitude <= 180);
+    }
+    function validOrder(uid,id,d) {
+      let p = profile(uid);
+      let dealer = approved(p);
+      let lines = d.items;
+      let n = lines.size();let ids=d.productIds;
+      return d.keys().hasOnly(['id','userId','roleAtOrder','items','deliveryAddress','paymentMethod','status','isSimulated','createdAt','productIds','latitude','longitude']) && validPin(d)
+        && d.id == id && d.userId == uid && d.createdAt == request.time
+        && d.status == 'requested' && d.isSimulated == true && text(d.deliveryAddress,500)
+        && d.roleAtOrder == (dealer ? 'dealer' : 'customer')
+        && (d.paymentMethod in ['Simulated UPI','Simulated Debit / Credit Card','Cash on Delivery (Simulated)']
+          || (dealer && d.paymentMethod == 'Dealer Net-30 Credit (Simulated)'))
+        && lines is list && n >= 1 && n <= 8
+        && d.productIds is list && d.productIds.size() == n && d.productIds.toSet().size() == n
+        && (n <= 0 || validLine(lines[0],ids[0],dealer))
+        && (n <= 1 || validLine(lines[1],ids[1],dealer))
+        && (n <= 2 || validLine(lines[2],ids[2],dealer))
+        && (n <= 3 || validLine(lines[3],ids[3],dealer))
+        && (n <= 4 || validLine(lines[4],ids[4],dealer))
+        && (n <= 5 || validLine(lines[5],ids[5],dealer))
+        && (n <= 6 || validLine(lines[6],ids[6],dealer))
+        && (n <= 7 || validLine(lines[7],ids[7],dealer));
+    }
+    function validBooking(uid,id,d) {
+      return d.keys().hasOnly(['id','userId','serviceType','productModel','preferredDate','timeSlot','address','phone','status','createdAt','notes'])
+        && d.id == id && d.userId == uid && d.createdAt == request.time
+        && d.status == 'requested' && text(d.productModel,180) && text(d.address,500) && text(d.phone,24)
+        && d.notes is string && d.notes.size() <= 1500
+        && d.preferredDate is timestamp && d.preferredDate > request.time
+        && d.preferredDate <= request.time + duration.value(61,'d')
+        && d.serviceType in ['installation','roService','filterReplacement','repair','amcRenewal']
+        && d.timeSlot in ['09:00 AM - 11:00 AM','10:00 AM - 12:00 PM','02:00 PM - 04:00 PM','04:30 PM - 06:30 PM'];
+    }
+    // Collection group queries are admin-only. Writes stay scoped to users/{uid}.
+    match /{path=**}/orders/{id} { allow read: if admin(); }
+    match /{path=**}/bookings/{id} { allow read: if admin(); }
+    function advance(steps) {
+      return admin() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status'])
+        && resource.data.status in steps && request.resource.data.status == steps[resource.data.status];
+    }
+    function review(uid) {
+      let d = request.resource.data;
+      return admin() && request.auth.uid != uid && resource.data.role == 'customer'
+        && resource.data.dealerStatus == 'pending'
+        && d.diff(resource.data).affectedKeys().hasOnly(['role','dealerStatus'])
+        && ((d.role == 'dealer' && d.dealerStatus == 'approved')
+          || (d.role == 'customer' && d.dealerStatus == 'rejected'));
+    }
+    match /users/{uid} {
+      allow read: if admin();
+      allow update: if review(uid);
+      allow get: if owner(uid);
+      allow create: if owner(uid) && signup(uid,request.resource.data);
+      allow update: if owner(uid) && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['address','city'])
+        && address(request.resource.data);
+      match /orders/{id} {
+        allow read: if owner(uid);
+        allow update: if advance({'requested':'confirmed','confirmed':'processing','processing':'dispatched','dispatched':'delivered'});
+        allow create: if owner(uid) && validOrder(uid,id,request.resource.data);
+      }
+      match /bookings/{id} {
+        allow read: if owner(uid);
+        allow update: if advance({'requested':'scheduled','scheduled':'technicianAssigned','technicianAssigned':'completed'});
+        allow create: if owner(uid) && exists(/databases/$(database)/documents/users/$(uid))
+          && validBooking(uid,id,request.resource.data);
+      }
+    }
+    // Everything else, including client writes to admins, is denied by default.
+  }
+}
+
+
+

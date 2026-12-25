@@ -1,0 +1,1046 @@
+[
+  {
+    "id": "AQ-PUR-001",
+    "name": "AquaPure Aura Pro 12L RO+UV+UF",
+    "category": "waterPurifiers",
+    "description": "Flagship wall-mounted 7-stage RO+UV+UF domestic purifier engineered for municipal and borewell water up to 2,000 ppm TDS. Includes smart LED purity ring and food-grade detachable tank.",
+    "retailPriceInr": 18490.0,
+    "wholesalePriceInr": 13200.0,
+    "imagePath": "assets/images/products/purifier_wall_ro.jpg",
+    "stockQuantity": 34,
+    "sku": "AP-AUR-12RO",
+    "specBadge": "12L • 7-Stage RO+UV",
+    "warrantyMonths": 24,
+    "dealerMoq": 3,
+    "rating": 4.8,
+    "reviewCount": 312,
+    "highlights": [
+      "Purifies borewell, tanker & municipal water up to 2000 ppm TDS",
+      "Zero-water-wastage recovery valve & TDS controller",
+      "12L food-grade ABS storage tank with detachable clean-cap"
+    ]
+  },
+  {
+    "id": "AQ-PUR-002",
+    "name": "AquaPure Obsidian Glass RO+UV+Copper",
+    "category": "waterPurifiers",
+    "description": "Matte obsidian glass-front wall purifier infused with active copper and zinc minerals. Built with digital TDS display, filter-life alerts, and stainless steel storage chamber.",
+    "retailPriceInr": 23990.0,
+    "wholesalePriceInr": 17400.0,
+    "imagePath": "assets/images/products/purifier_black_ro.png",
+    "stockQuantity": 19,
+    "sku": "AP-OBS-10CU",
+    "specBadge": "10L SS • Copper+UV",
+    "warrantyMonths": 24,
+    "dealerMoq": 3,
+    "rating": 4.9,
+    "reviewCount": 218,
+    "highlights": [
+      "304 surgical-grade stainless steel inner storage tank",
+      "Active Copper + Zinc mineralization cartridge",
+      "Smart filter replacement & UV fail alert ring"
+    ]
+  },
+  {
+    "id": "AQ-PUR-003",
+    "name": "AquaPure UnderSink Compact 100GPD RO",
+    "category": "waterPurifiers",
+    "description": "Space-saving modular under-counter RO purification unit paired with a 12L pressurized hydro-pneumatic tank and brushed chrome gooseneck faucet for modern modular kitchens.",
+    "retailPriceInr": 19800.0,
+    "wholesalePriceInr": 14100.0,
+    "imagePath": "assets/images/products/purifier_undersink.png",
+    "stockQuantity": 22,
+    "sku": "AP-USK-100G",
+    "specBadge": "Under-Sink • 100 GPD",
+    "warrantyMonths": 24,
+    "dealerMoq": 3,
+    "rating": 4.7,
+    "reviewCount": 145,
+    "highlights": [
+      "Concealed under-sink installation with zero wall clutter",
+      "Includes 12L pressurized NSF-grade storage tank & chrome faucet",
+      "High-flow 100 GPD membrane delivers 20 LPH purification"
+    ]
+  },
+  {
+    "id": "AQ-PUR-004",
+    "name": "AquaPure Commercial 50 LPH RO Skid",
+    "category": "waterPurifiers",
+    "description": "Heavy-duty stainless steel 50 LPH commercial RO plant for offices, clinics, cafes, and schools. Equipped with dual FRP pre-treatment vessels, twin pressure gauges, and auto-flush panel.",
+    "retailPriceInr": 44500.0,
+    "wholesalePriceInr": 33900.0,
+    "imagePath": "assets/images/products/purifier_commercial.png",
+    "stockQuantity": 8,
+    "sku": "AP-COM-50LPH",
+    "specBadge": "50 LPH • SS Skid",
+    "warrantyMonths": 12,
+    "dealerMoq": 2,
+    "rating": 4.9,
+    "reviewCount": 84,
+    "highlights": [
+      "50 liters/hour continuous output for 50–150 people",
+      "SS-304 corrosion-resistant skid with dry-run protection",
+      "Dual glycerine-filled pressure gauges & auto-flush solenoid"
+    ]
+  },
+  {
+    "id": "AQ-PUR-005",
+    "name": "AquaPure Crest 10L Alkaline RO+UV",
+    "category": "waterPurifiers",
+    "description": "Balanced pH 8.5 alkaline water purifier with dual sediment-carbon pre-filtration and high-recovery RO membrane.",
+    "retailPriceInr": 15990.0,
+    "wholesalePriceInr": 11400.0,
+    "imagePath": "assets/images/products/purifier_wall_ro.jpg",
+    "stockQuantity": 41,
+    "sku": "AP-CRS-10ALK",
+    "specBadge": "10L • pH 8.5 Alkaline",
+    "warrantyMonths": 12,
+    "dealerMoq": 4,
+    "rating": 4.6,
+    "reviewCount": 190,
+    "highlights": [
+      "Raises purified water pH to 8.0–8.8 for natural balance",
+      "15 LPH purification speed with 24V silent booster pump"
+    ]
+  },
+  {
+    "id": "AQ-PUR-006",
+    "name": "AquaPure Onyx UV+UF Gravity-Free",
+    "category": "waterPurifiers",
+    "description": "Non-RO UV+UF purifier ideal for low-TDS municipal water (<250 ppm) where retaining natural minerals with zero water wastage is preferred.",
+    "retailPriceInr": 10490.0,
+    "wholesalePriceInr": 7450.0,
+    "imagePath": "assets/images/products/purifier_black_ro.png",
+    "stockQuantity": 29,
+    "sku": "AP-ONX-UVUF",
+    "specBadge": "9L • Zero Wastage UV+UF",
+    "warrantyMonths": 12,
+    "dealerMoq": 5,
+    "rating": 4.5,
+    "reviewCount": 112,
+    "highlights": [
+      "100% water recovery — zero reject stream",
+      "0.01-micron hollow-fiber UF + 11W Philips-grade UV chamber"
+    ]
+  },
+  {
+    "id": "AQ-PUR-007",
+    "name": "AquaPure HydroPlus 15L Family RO",
+    "category": "waterPurifiers",
+    "description": "Large 15-liter storage capacity domestic RO+TDS-adjuster purifier built for joint families and areas with intermittent water supply.",
+    "retailPriceInr": 16990.0,
+    "wholesalePriceInr": 12150.0,
+    "imagePath": "assets/images/products/purifier_wall_ro.jpg",
+    "stockQuantity": 26,
+    "sku": "AP-HYD-15RO",
+    "specBadge": "15L • High Capacity",
+    "warrantyMonths": 18,
+    "dealerMoq": 4,
+    "rating": 4.7,
+    "reviewCount": 164,
+    "highlights": [
+      "Extra-large 15L tank with translucent water-level window",
+      "Dual-stage pre-sediment kit included in box"
+    ]
+  },
+  {
+    "id": "AQ-PUR-008",
+    "name": "AquaPure Stealth Pro Under-Counter UV+RO",
+    "category": "waterPurifiers",
+    "description": "Compact under-sink RO+UV unit with integrated pressure tank, refrigerator ice-maker tee, and low-noise 75 GPD diaphragm pump.",
+    "retailPriceInr": 22400.0,
+    "wholesalePriceInr": 16300.0,
+    "imagePath": "assets/images/products/purifier_undersink.png",
+    "stockQuantity": 14,
+    "sku": "AP-STL-UCUV",
+    "specBadge": "Under-Sink • RO+UV",
+    "warrantyMonths": 24,
+    "dealerMoq": 3,
+    "rating": 4.8,
+    "reviewCount": 79,
+    "highlights": [
+      "Built-in 11W UV post-sterilizer before faucet outlet",
+      "Push-fit John Guest style fittings for leak-free cabinets"
+    ]
+  },
+  {
+    "id": "AQ-PUR-009",
+    "name": "AquaPure Titan 100 LPH Commercial Plant",
+    "category": "waterPurifiers",
+    "description": "Industrial-grade 100 LPH RO purification plant featuring twin 4021 membranes, SS multistage vertical pump, and TDS auto-cutoff controller.",
+    "retailPriceInr": 68900.0,
+    "wholesalePriceInr": 52500.0,
+    "imagePath": "assets/images/products/purifier_commercial.png",
+    "stockQuantity": 5,
+    "sku": "AP-TTN-100LPH",
+    "specBadge": "100 LPH • Commercial",
+    "warrantyMonths": 12,
+    "dealerMoq": 1,
+    "rating": 4.9,
+    "reviewCount": 41,
+    "highlights": [
+      "Dual 4021 high-rejection membranes (up to 3,000 ppm TDS)",
+      "Digital panel with amp meter, TDS readout & low-pressure trip"
+    ]
+  },
+  {
+    "id": "AQ-PUR-010",
+    "name": "AquaPure CopperGuard Smart 12L",
+    "category": "waterPurifiers",
+    "description": "Active copper infusion + UV-LED in-tank sterilization purifier in deep ocean finish with child-safe dispense lock.",
+    "retailPriceInr": 20490.0,
+    "wholesalePriceInr": 14800.0,
+    "imagePath": "assets/images/products/purifier_black_ro.png",
+    "stockQuantity": 17,
+    "sku": "AP-CPG-12UV",
+    "specBadge": "12L • In-Tank UV LED",
+    "warrantyMonths": 24,
+    "dealerMoq": 3,
+    "rating": 4.7,
+    "reviewCount": 138,
+    "highlights": [
+      "Hourly UV-LED tank sanitization keeps stored water fresh",
+      "Balanced copper + calcium + magnesium mineral cartridge"
+    ]
+  },
+  {
+    "id": "AQ-PUR-011",
+    "name": "AquaPure EcoLite 8L Budget RO",
+    "category": "waterPurifiers",
+    "description": "Reliable 5-stage domestic RO purifier with 80 GPD membrane and easy-access front service panel, optimized for rental homes and compact kitchens.",
+    "retailPriceInr": 11490.0,
+    "wholesalePriceInr": 7950.0,
+    "imagePath": "assets/images/products/purifier_wall_ro.jpg",
+    "stockQuantity": 52,
+    "sku": "AP-ECL-08RO",
+    "specBadge": "8L • Value 5-Stage",
+    "warrantyMonths": 12,
+    "dealerMoq": 5,
+    "rating": 4.5,
+    "reviewCount": 245,
+    "highlights": [
+      "Fast 15-minute cartridge replacement architecture",
+      "Compact 8L tank fits tight apartment wall spaces"
+    ]
+  },
+  {
+    "id": "AQ-PUR-012",
+    "name": "AquaPure Bistro 25 LPH Commercial RO",
+    "category": "waterPurifiers",
+    "description": "25 LPH commercial under-counter/wall-skid RO system tailored for coffee machines, restaurants, and boutique offices.",
+    "retailPriceInr": 28900.0,
+    "wholesalePriceInr": 21500.0,
+    "imagePath": "assets/images/products/purifier_commercial.png",
+    "stockQuantity": 11,
+    "sku": "AP-BST-25LPH",
+    "specBadge": "25 LPH • Cafe/Office",
+    "warrantyMonths": 12,
+    "dealerMoq": 2,
+    "rating": 4.8,
+    "reviewCount": 63,
+    "highlights": [
+      "Ideal feed water TDS balance for espresso & beverage machines",
+      "Twin 100 GPD high-recovery membranes with pressure gauge"
+    ]
+  },
+  {
+    "id": "AQ-DSP-001",
+    "name": "AquaPure Arctic Bottom-Load Dispenser",
+    "category": "waterDispensers",
+    "description": "Sleek bottom-loading 3-tap (Hot, Ambient, Cold) floor-standing dispenser with concealed 20L jar bay, child-safety hot lock, and brushed stainless lower door.",
+    "retailPriceInr": 14990.0,
+    "wholesalePriceInr": 10900.0,
+    "imagePath": "assets/images/products/dispenser_floor.jpg",
+    "stockQuantity": 24,
+    "sku": "AP-ARC-BTM3",
+    "specBadge": "3-Tap • Bottom Load",
+    "warrantyMonths": 12,
+    "dealerMoq": 3,
+    "rating": 4.8,
+    "reviewCount": 152,
+    "highlights": [
+      "No heavy lifting — 20L bottle slides inside lower cabinet",
+      "Food-grade SS-304 hot (88°C) and cold (6°C) reservoirs"
+    ]
+  },
+  {
+    "id": "AQ-DSP-002",
+    "name": "AquaPure Breeze Countertop Digital Dispenser",
+    "category": "waterDispensers",
+    "description": "Compact tabletop hot & cold water dispenser with dual digital LED temperature readout (85°C / 6°C) and whisper-quiet compressor cooling.",
+    "retailPriceInr": 10990.0,
+    "wholesalePriceInr": 7900.0,
+    "imagePath": "assets/images/products/dispenser_countertop.jpg",
+    "stockQuantity": 31,
+    "sku": "AP-BRZ-TBL2",
+    "specBadge": "Tabletop • Digital LED",
+    "warrantyMonths": 12,
+    "dealerMoq": 4,
+    "rating": 4.7,
+    "reviewCount": 127,
+    "highlights": [
+      "Live dual temperature panel with touch hot/cold lock",
+      "Direct RO-line or top-bottle compatible inlet"
+    ]
+  },
+  {
+    "id": "AQ-DSP-003",
+    "name": "AquaPure Glacier SS 40L Water Cooler",
+    "category": "waterDispensers",
+    "description": "Commercial 40-liter storage / 40 LPH cooling brushed stainless steel drinking water cooler with twin high-flow push faucets for schools, factories, and offices.",
+    "retailPriceInr": 29500.0,
+    "wholesalePriceInr": 22400.0,
+    "imagePath": "assets/images/products/dispenser_cooler.png",
+    "stockQuantity": 9,
+    "sku": "AP-GLC-40LSS",
+    "specBadge": "40L • SS-304 Cooler",
+    "warrantyMonths": 12,
+    "dealerMoq": 2,
+    "rating": 4.8,
+    "reviewCount": 74,
+    "highlights": [
+      "Eco-friendly R134a refrigerant with heavy-duty tropicalized compressor",
+      "Full SS-304 tank and outer cladding for outdoor/corridor durability"
+    ]
+  },
+  {
+    "id": "AQ-DSP-004",
+    "name": "AquaPure Executive POU Floor Dispenser",
+    "category": "waterDispensers",
+    "description": "Point-of-Use floor-standing dispenser with built-in 4-stage UF+Carbon filtration connecting directly to your pressurized water line.",
+    "retailPriceInr": 19490.0,
+    "wholesalePriceInr": 14200.0,
+    "imagePath": "assets/images/products/dispenser_floor.jpg",
+    "stockQuantity": 15,
+    "sku": "AP-EXE-POU3",
+    "specBadge": "POU • Built-in Filter",
+    "warrantyMonths": 12,
+    "dealerMoq": 3,
+    "rating": 4.7,
+    "reviewCount": 68,
+    "highlights": [
+      "Eliminates 20L water jars completely with inline filtration",
+      "Hot, Normal & Chilled taps with removable drip tray"
+    ]
+  },
+  {
+    "id": "AQ-DSP-005",
+    "name": "AquaPure Studio Mini Hot & Cold Dispenser",
+    "category": "waterDispensers",
+    "description": "Space-efficient countertop dispenser built for home offices, reception desks, and hotel suites with instant 3L/hr chilling.",
+    "retailPriceInr": 8990.0,
+    "wholesalePriceInr": 6500.0,
+    "imagePath": "assets/images/products/dispenser_countertop.jpg",
+    "stockQuantity": 38,
+    "sku": "AP-STD-MINI",
+    "specBadge": "Compact • 3 LPH Cool",
+    "warrantyMonths": 12,
+    "dealerMoq": 5,
+    "rating": 4.5,
+    "reviewCount": 95,
+    "highlights": [
+      "Fits neatly under standard kitchen wall cabinets",
+      "Independent rear power switches for hot & cold tanks"
+    ]
+  },
+  {
+    "id": "AQ-DSP-006",
+    "name": "AquaPure Glacier SS 80L Industrial Cooler",
+    "category": "waterDispensers",
+    "description": "High-capacity 80-liter stainless steel drinking water cooler engineered for campuses, hospitals, and manufacturing floors.",
+    "retailPriceInr": 39800.0,
+    "wholesalePriceInr": 30200.0,
+    "imagePath": "assets/images/products/dispenser_cooler.png",
+    "stockQuantity": 6,
+    "sku": "AP-GLC-80LSS",
+    "specBadge": "80L • Twin Faucet",
+    "warrantyMonths": 12,
+    "dealerMoq": 2,
+    "rating": 4.9,
+    "reviewCount": 52,
+    "highlights": [
+      "Cools up to 400 glasses per hour in 45°C ambient heat",
+      "PUF insulated tank holds chill during power outages"
+    ]
+  },
+  {
+    "id": "AQ-DSP-007",
+    "name": "AquaPure Frost RO-Integrated Dispenser",
+    "category": "waterDispensers",
+    "description": "All-in-one floor-standing 5-stage RO purifier + Hot/Cold/Ambient dispenser with concealed 12L internal storage.",
+    "retailPriceInr": 26900.0,
+    "wholesalePriceInr": 19800.0,
+    "imagePath": "assets/images/products/dispenser_floor.jpg",
+    "stockQuantity": 12,
+    "sku": "AP-FRS-RO3T",
+    "specBadge": "RO + Hot/Cold • Floor",
+    "warrantyMonths": 12,
+    "dealerMoq": 2,
+    "rating": 4.8,
+    "reviewCount": 89,
+    "highlights": [
+      "Integrated 80 GPD RO purification inside lower bay",
+      "Auto-shutoff float valve prevents tank overflow"
+    ]
+  },
+  {
+    "id": "AQ-DSP-008",
+    "name": "AquaPure DeskPro UV Tabletop Dispenser",
+    "category": "waterDispensers",
+    "description": "Direct-plumbed tabletop dispenser with UV sanitization chamber, digital temperature display, and stainless drip grate.",
+    "retailPriceInr": 13490.0,
+    "wholesalePriceInr": 9750.0,
+    "imagePath": "assets/images/products/dispenser_countertop.jpg",
+    "stockQuantity": 20,
+    "sku": "AP-DSK-UV2T",
+    "specBadge": "Tabletop • UV + Temp",
+    "warrantyMonths": 12,
+    "dealerMoq": 4,
+    "rating": 4.6,
+    "reviewCount": 61,
+    "highlights": [
+      "11W UV lamp sterilizes water immediately before dispensing",
+      "High-clearance 22 cm bay accommodates tall sports bottles"
+    ]
+  },
+  {
+    "id": "AQ-DSP-009",
+    "name": "AquaPure Glacier SS 120L Mega Cooler",
+    "category": "waterDispensers",
+    "description": "Heavy-duty 120L stainless steel water cooler with auto-RO input port, overload compressor protector, and lockable drain valve.",
+    "retailPriceInr": 49500.0,
+    "wholesalePriceInr": 37900.0,
+    "imagePath": "assets/images/products/dispenser_cooler.png",
+    "stockQuantity": 4,
+    "sku": "AP-GLC-120SS",
+    "specBadge": "120L • Heavy Duty",
+    "warrantyMonths": 12,
+    "dealerMoq": 1,
+    "rating": 4.9,
+    "reviewCount": 33,
+    "highlights": [
+      "Twin rotary-compressor circuit for rapid recovery",
+      "Pre-fitted float valve ready to pair with commercial RO plants"
+    ]
+  },
+  {
+    "id": "AQ-DSP-010",
+    "name": "AquaPure Horizon Floor Storage Dispenser",
+    "category": "waterDispensers",
+    "description": "Top-loading floor-standing hot, normal & cold water dispenser with 16L hygienic bottom cabinet and stainless steel reservoirs.",
+    "retailPriceInr": 11990.0,
+    "wholesalePriceInr": 8650.0,
+    "imagePath": "assets/images/products/dispenser_floor.jpg",
+    "stockQuantity": 28,
+    "sku": "AP-HRZ-FLR3",
+    "specBadge": "Top Load • 3-Tap",
+    "warrantyMonths": 12,
+    "dealerMoq": 4,
+    "rating": 4.6,
+    "reviewCount": 110,
+    "highlights": [
+      "Universal anti-spill bottle collar fits standard 20L cans",
+      "Low-noise 85W cooling compressor"
+    ]
+  },
+  {
+    "id": "AQ-PMP-001",
+    "name": "AquaPure Force 75 GPD RO Booster Pump",
+    "category": "waterPumps",
+    "description": "Heavy-duty 24V DC copper-winding diaphragm booster pump delivering steady 125 PSI operating pressure for all 50–80 GPD domestic RO systems.",
+    "retailPriceInr": 2290.0,
+    "wholesalePriceInr": 1450.0,
+    "imagePath": "assets/images/products/pump_booster.png",
+    "stockQuantity": 85,
+    "sku": "AP-FRC-75GPD",
+    "specBadge": "24V DC • 75 GPD",
+    "warrantyMonths": 12,
+    "dealerMoq": 10,
+    "rating": 4.8,
+    "reviewCount": 412,
+    "highlights": [
+      "100% copper motor winding with low-vibration rubber feet",
+      "Self-priming suction lift up to 2 meters"
+    ]
+  },
+  {
+    "id": "AQ-PMP-002",
+    "name": "AquaPure Force 100 GPD Heavy Booster Pump",
+    "category": "waterPumps",
+    "description": "High-flow 24V DC 100 GPD booster pump engineered for under-sink RO units, high-TDS borewell water, and 25 LPH commercial skids.",
+    "retailPriceInr": 2790.0,
+    "wholesalePriceInr": 1790.0,
+    "imagePath": "assets/images/products/pump_booster.png",
+    "stockQuantity": 64,
+    "sku": "AP-FRC-100GPD",
+    "specBadge": "24V DC • 100 GPD",
+    "warrantyMonths": 12,
+    "dealerMoq": 10,
+    "rating": 4.8,
+    "reviewCount": 287,
+    "highlights": [
+      "Delivers 1.6 LPM open flow at 135 PSI max pressure",
+      "Thermal overload protection for continuous commercial duty"
+    ]
+  },
+  {
+    "id": "AQ-PMP-003",
+    "name": "AquaPure HydroMax 0.5 HP Pressure Pump",
+    "category": "waterPumps",
+    "description": "Automatic domestic pressure booster pump with brass impeller casing, pressure switch controller, and analog gauge for overhead tank and apartment lines.",
+    "retailPriceInr": 7490.0,
+    "wholesalePriceInr": 5350.0,
+    "imagePath": "assets/images/products/pump_pressure.jpg",
+    "stockQuantity": 23,
+    "sku": "AP-HMX-05HP",
+    "specBadge": "0.5 HP • Auto Brass",
+    "warrantyMonths": 12,
+    "dealerMoq": 4,
+    "rating": 4.7,
+    "reviewCount": 148,
+    "highlights": [
+      "Auto start/stop pressure switch maintains constant tap pressure",
+      "Forged brass impeller prevents jamming after idle periods"
+    ]
+  },
+  {
+    "id": "AQ-PMP-004",
+    "name": "AquaPure VertiFlow SS Multistage Pump 1HP",
+    "category": "waterPumps",
+    "description": "Vertical SS-304 multistage centrifugal high-pressure pump engineered for 100–250 LPH commercial RO plants and industrial membrane skids.",
+    "retailPriceInr": 18900.0,
+    "wholesalePriceInr": 14200.0,
+    "imagePath": "assets/images/products/pump_commercial.jpg",
+    "stockQuantity": 11,
+    "sku": "AP-VTF-1HPSS",
+    "specBadge": "1 HP • SS Multistage",
+    "warrantyMonths": 12,
+    "dealerMoq": 2,
+    "rating": 4.9,
+    "reviewCount": 66,
+    "highlights": [
+      "SS-304 impellers, diffusers & shaft with SiC mechanical seal",
+      "Up to 14 bar operating head for brackish RO membranes"
+    ]
+  },
+  {
+    "id": "AQ-PMP-005",
+    "name": "AquaPure Force 300 GPD Commercial Booster",
+    "category": "waterPumps",
+    "description": "36V/24V high-output diaphragm booster pump tailored for 50 LPH commercial water purifiers and dual-membrane systems.",
+    "retailPriceInr": 5490.0,
+    "wholesalePriceInr": 3850.0,
+    "imagePath": "assets/images/products/pump_booster.png",
+    "stockQuantity": 30,
+    "sku": "AP-FRC-300GPD",
+    "specBadge": "36V • 300 GPD",
+    "warrantyMonths": 12,
+    "dealerMoq": 5,
+    "rating": 4.7,
+    "reviewCount": 119,
+    "highlights": [
+      "3.2 LPM flow rate supports twin 150 GPD or single 300 GPD membrane",
+      "Includes 3/8\" brass quick-fit adapters"
+    ]
+  },
+  {
+    "id": "AQ-PMP-006",
+    "name": "AquaPure HydroMax 1.0 HP Home Booster",
+    "category": "waterPumps",
+    "description": "1 HP automatic brass-head pressure booster pump with integrated pressure gauge and dry-run cutoff for multi-storey bungalows.",
+    "retailPriceInr": 10990.0,
+    "wholesalePriceInr": 7950.0,
+    "imagePath": "assets/images/products/pump_pressure.jpg",
+    "stockQuantity": 16,
+    "sku": "AP-HMX-10HP",
+    "specBadge": "1.0 HP • Auto Gauge",
+    "warrantyMonths": 12,
+    "dealerMoq": 3,
+    "rating": 4.8,
+    "reviewCount": 92,
+    "highlights": [
+      "Supports up to 4 bathrooms + RO inlet simultaneously",
+      "IP54 splash-proof motor housing with finned cooling"
+    ]
+  },
+  {
+    "id": "AQ-PMP-007",
+    "name": "AquaPure VertiFlow 2HP Commercial RO Pump",
+    "category": "waterPumps",
+    "description": "2 HP vertical multistage stainless steel RO feed pump built for 500 LPH commercial and institutional water plants.",
+    "retailPriceInr": 25900.0,
+    "wholesalePriceInr": 19600.0,
+    "imagePath": "assets/images/products/pump_commercial.jpg",
+    "stockQuantity": 7,
+    "sku": "AP-VTF-2HPSS",
+    "specBadge": "2 HP • 500 LPH",
+    "warrantyMonths": 12,
+    "dealerMoq": 2,
+    "rating": 4.9,
+    "reviewCount": 44,
+    "highlights": [
+      "High-efficiency IE2 TEFC motor with flange PN25 connections",
+      "Low noise <62 dB continuous industrial rating"
+    ]
+  },
+  {
+    "id": "AQ-PMP-008",
+    "name": "AquaPure SilentPulse 50 GPD Compact Pump",
+    "category": "waterPumps",
+    "description": "Ultra-quiet 24V DC 50 GPD diaphragm booster pump designed for compact domestic RO cabinets and low-noise kitchens.",
+    "retailPriceInr": 1990.0,
+    "wholesalePriceInr": 1280.0,
+    "imagePath": "assets/images/products/pump_booster.png",
+    "stockQuantity": 72,
+    "sku": "AP-SLP-50GPD",
+    "specBadge": "24V DC • Ultra Quiet",
+    "warrantyMonths": 12,
+    "dealerMoq": 10,
+    "rating": 4.6,
+    "reviewCount": 175,
+    "highlights": [
+      "Balanced 3-chamber diaphragm reduces cabinet resonance",
+      "1/4\" NPT ports ready for push-fit elbows"
+    ]
+  },
+  {
+    "id": "AQ-PMP-009",
+    "name": "AquaPure RawFeed 0.5HP Monoblock Pump",
+    "category": "waterPumps",
+    "description": "Self-priming raw water feed pump with thermal overload protector to feed pre-filtration sand/carbon vessels in commercial RO plants.",
+    "retailPriceInr": 6290.0,
+    "wholesalePriceInr": 4550.0,
+    "imagePath": "assets/images/products/pump_pressure.jpg",
+    "stockQuantity": 21,
+    "sku": "AP-RWF-05HP",
+    "specBadge": "0.5 HP • Raw Feed",
+    "warrantyMonths": 12,
+    "dealerMoq": 4,
+    "rating": 4.6,
+    "reviewCount": 83,
+    "highlights": [
+      "Brass insert casing resists hard-water scaling",
+      "Continuous S1 duty rating for commercial skid integration"
+    ]
+  },
+  {
+    "id": "AQ-PMP-010",
+    "name": "AquaPure VertiFlow 3HP Plant Pump (3-Phase)",
+    "category": "waterPumps",
+    "description": "3-Phase 3 HP stainless vertical multistage pump for 1000 LPH community water ATMs and industrial RO plants.",
+    "retailPriceInr": 34500.0,
+    "wholesalePriceInr": 26400.0,
+    "imagePath": "assets/images/products/pump_commercial.jpg",
+    "stockQuantity": 5,
+    "sku": "AP-VTF-3HP3P",
+    "specBadge": "3 HP • 3-Phase SS",
+    "warrantyMonths": 12,
+    "dealerMoq": 1,
+    "rating": 4.9,
+    "reviewCount": 29,
+    "highlights": [
+      "415V 3-phase heavy duty motor for 1000 LPH plants",
+      "Cartridge mechanical seal for 10-minute field servicing"
+    ]
+  },
+  {
+    "id": "AQ-FLT-001",
+    "name": "AquaPure 10\" Spun PP Sediment Filter (5 Micron)",
+    "category": "filters",
+    "description": "Multi-gradient density 100% virgin polypropylene spun sediment cartridge removing sand, rust, silt, and suspended particles down to 5 microns.",
+    "retailPriceInr": 249.0,
+    "wholesalePriceInr": 115.0,
+    "imagePath": "assets/images/products/filter_sediment.png",
+    "stockQuantity": 420,
+    "sku": "AP-SPN-10PP5",
+    "specBadge": "5 Micron • 10\" Spun",
+    "warrantyMonths": 6,
+    "dealerMoq": 25,
+    "rating": 4.7,
+    "reviewCount": 640,
+    "highlights": [
+      "Universal 10\" x 2.5\" fit for all external pre-filter bowls",
+      "High dirt-holding capacity up to 6,000 liters"
+    ]
+  },
+  {
+    "id": "AQ-FLT-002",
+    "name": "AquaPure Inline Sediment Filter Capsule (8\")",
+    "category": "filters",
+    "description": "Sealed 8-inch 1/4\" quick-connect inline PP sediment cartridge for internal Stage-1 protection inside domestic RO purifiers.",
+    "retailPriceInr": 349.0,
+    "wholesalePriceInr": 165.0,
+    "imagePath": "assets/images/products/filter_sediment.png",
+    "stockQuantity": 310,
+    "sku": "AP-INL-SED8",
+    "specBadge": "8\" Inline • Push-Fit",
+    "warrantyMonths": 6,
+    "dealerMoq": 20,
+    "rating": 4.6,
+    "reviewCount": 380,
+    "highlights": [
+      "Ultrasonic welded virgin food-grade polypropylene shell",
+      "Built-in 1/4\" push-fit connectors for zero-tool replacement"
+    ]
+  },
+  {
+    "id": "AQ-FLT-003",
+    "name": "AquaPure CTO Activated Carbon Block (10\")",
+    "category": "filters",
+    "description": "Coconut-shell extruded carbon block cartridge engineered for high chlorine, VOC, pesticide, and odor adsorption prior to the RO membrane.",
+    "retailPriceInr": 399.0,
+    "wholesalePriceInr": 195.0,
+    "imagePath": "assets/images/products/filter_carbon.png",
+    "stockQuantity": 280,
+    "sku": "AP-CTO-10BLK",
+    "specBadge": "Coconut Carbon • 10\"",
+    "warrantyMonths": 6,
+    "dealerMoq": 20,
+    "rating": 4.8,
+    "reviewCount": 410,
+    "highlights": [
+      "1000+ iodine value acid-washed coconut shell carbon",
+      "Protects delicate TFC RO membranes from free chlorine damage"
+    ]
+  },
+  {
+    "id": "AQ-FLT-004",
+    "name": "AquaPure GAC Granular Carbon Pre-Filter",
+    "category": "filters",
+    "description": "High-flow granular activated carbon cartridge with anti-channeling pad for deep organic impurity and taste/odor removal.",
+    "retailPriceInr": 379.0,
+    "wholesalePriceInr": 185.0,
+    "imagePath": "assets/images/products/filter_carbon.png",
+    "stockQuantity": 250,
+    "sku": "AP-GAC-10GRN",
+    "specBadge": "High Flow • GAC",
+    "warrantyMonths": 6,
+    "dealerMoq": 20,
+    "rating": 4.6,
+    "reviewCount": 230,
+    "highlights": [
+      "Minimal pressure drop even on low-pressure municipal lines",
+      "Food-grade NSF-certified coconut shell media"
+    ]
+  },
+  {
+    "id": "AQ-FLT-005",
+    "name": "AquaPure UltraMem 80 GPD High-TDS RO Membrane",
+    "category": "filters",
+    "description": "13-layer thin-film composite (TFC) 80 GPD spiral-wound RO membrane achieving 97.5% salt rejection for borewell TDS up to 2,500 ppm.",
+    "retailPriceInr": 1490.0,
+    "wholesalePriceInr": 820.0,
+    "imagePath": "assets/images/products/filter_membrane.png",
+    "stockQuantity": 145,
+    "sku": "AP-MEM-80GPD",
+    "specBadge": "80 GPD • 97.5% Rej",
+    "warrantyMonths": 6,
+    "dealerMoq": 10,
+    "rating": 4.9,
+    "reviewCount": 520,
+    "highlights": [
+      "Dry-shipped vacuum-sealed membrane for 3-year shelf life",
+      "Fits standard 1812 domestic RO membrane housings"
+    ]
+  },
+  {
+    "id": "AQ-FLT-006",
+    "name": "AquaPure UltraMem 100 GPD Fast-Flow Membrane",
+    "category": "filters",
+    "description": "High-permeate 100 GPD TFC RO membrane delivering up to 20 LPH output for high-usage families and under-sink systems.",
+    "retailPriceInr": 1790.0,
+    "wholesalePriceInr": 980.0,
+    "imagePath": "assets/images/products/filter_membrane.png",
+    "stockQuantity": 110,
+    "sku": "AP-MEM-100GPD",
+    "specBadge": "100 GPD • 20 LPH",
+    "warrantyMonths": 6,
+    "dealerMoq": 10,
+    "rating": 4.8,
+    "reviewCount": 315,
+    "highlights": [
+      "Anti-fouling polyamide sheet resists calcium & silica scaling",
+      "Double O-ring product stem for tight seal"
+    ]
+  },
+  {
+    "id": "AQ-FLT-007",
+    "name": "AquaPure Alkaline + Copper Mineral Cartridge",
+    "category": "filters",
+    "description": "4-in-1 post-RO mineralizer cartridge combining alkaline ceramic balls, copper granules, ORP balls, and activated silver carbon.",
+    "retailPriceInr": 799.0,
+    "wholesalePriceInr": 410.0,
+    "imagePath": "assets/images/products/filter_alkaline_uv.png",
+    "stockQuantity": 190,
+    "sku": "AP-ALK-CU4IN1",
+    "specBadge": "pH 8.5 • Copper+Zinc",
+    "warrantyMonths": 6,
+    "dealerMoq": 15,
+    "rating": 4.8,
+    "reviewCount": 294,
+    "highlights": [
+      "Balances post-RO water pH and adds natural Ca/Mg/Cu minerals",
+      "6,000-liter active mineral release lifespan"
+    ]
+  },
+  {
+    "id": "AQ-FLT-008",
+    "name": "AquaPure 11W UV Lamp & Quartz Glass Sleeve Kit",
+    "category": "filters",
+    "description": "Genuine 254 nm UV-C 11W 4-pin germicidal lamp paired with a high-transmittance fused quartz sleeve for 99.99% microbial inactivation.",
+    "retailPriceInr": 890.0,
+    "wholesalePriceInr": 490.0,
+    "imagePath": "assets/images/products/filter_alkaline_uv.png",
+    "stockQuantity": 130,
+    "sku": "AP-UVL-11WKIT",
+    "specBadge": "11W UV-C • 9000 hrs",
+    "warrantyMonths": 6,
+    "dealerMoq": 10,
+    "rating": 4.7,
+    "reviewCount": 205,
+    "highlights": [
+      "9,000-hour rated continuous UV-C output",
+      "Includes silicone sealing O-rings for quartz sleeve"
+    ]
+  },
+  {
+    "id": "AQ-FLT-009",
+    "name": "AquaPure 20\" Jumbo Spun Sediment Filter",
+    "category": "filters",
+    "description": "20-inch commercial jumbo spun polypropylene pre-filter cartridge for 25–100 LPH commercial RO skids and whole-house housings.",
+    "retailPriceInr": 549.0,
+    "wholesalePriceInr": 280.0,
+    "imagePath": "assets/images/products/filter_sediment.png",
+    "stockQuantity": 160,
+    "sku": "AP-SPN-20JMB",
+    "specBadge": "20\" Jumbo • 5 Micron",
+    "warrantyMonths": 6,
+    "dealerMoq": 15,
+    "rating": 4.7,
+    "reviewCount": 142,
+    "highlights": [
+      "3x surface area compared to standard 10-inch cartridges",
+      "Handles high flow rates up to 20 LPM with low pressure loss"
+    ]
+  },
+  {
+    "id": "AQ-FLT-010",
+    "name": "AquaPure Annual 4-Stage RO Service Filter Kit",
+    "category": "filters",
+    "description": "Complete 1-year domestic RO service pack bundling 1x Spun PP, 1x Inline Sediment, 1x CTO Carbon Block, and 1x Mineral Alkaline Post-Carbon.",
+    "retailPriceInr": 1499.0,
+    "wholesalePriceInr": 790.0,
+    "imagePath": "assets/images/products/filter_carbon.png",
+    "stockQuantity": 98,
+    "sku": "AP-KIT-4STGYR",
+    "specBadge": "4-Filter • 1-Yr Pack",
+    "warrantyMonths": 6,
+    "dealerMoq": 10,
+    "rating": 4.9,
+    "reviewCount": 470,
+    "highlights": [
+      "Everything needed for annual preventive RO servicing",
+      "Compatible with all standard domestic RO cabinets"
+    ]
+  },
+  {
+    "id": "AQ-SPR-001",
+    "name": "AquaPure Digital TDS & Temp Meter Pen",
+    "category": "spareParts",
+    "description": "Precision ATC (Automatic Temperature Compensation) digital TDS tester measuring 0–9,990 ppm with hold button and protective cap.",
+    "retailPriceInr": 499.0,
+    "wholesalePriceInr": 245.0,
+    "imagePath": "assets/images/products/part_tds_flow.jpg",
+    "stockQuantity": 210,
+    "sku": "AP-TDS-PEN01",
+    "specBadge": "0–9990 ppm • ATC",
+    "warrantyMonths": 6,
+    "dealerMoq": 15,
+    "rating": 4.8,
+    "reviewCount": 530,
+    "highlights": [
+      "Factory calibrated at 342 ppm NaCl solution (±2% accuracy)",
+      "Titanium alloy electrodes with auto-off after 5 minutes"
+    ]
+  },
+  {
+    "id": "AQ-SPR-002",
+    "name": "AquaPure Inline Hall-Effect Water Flow Sensor",
+    "category": "spareParts",
+    "description": "Food-grade turbine Hall-effect flow sensor with 3-pin JST harness for smart RO controllers and filter-life metering.",
+    "retailPriceInr": 449.0,
+    "wholesalePriceInr": 220.0,
+    "imagePath": "assets/images/products/part_tds_flow.jpg",
+    "stockQuantity": 175,
+    "sku": "AP-FLW-SEN01",
+    "specBadge": "0.3–6 LPM • 5V Hall",
+    "warrantyMonths": 6,
+    "dealerMoq": 20,
+    "rating": 4.6,
+    "reviewCount": 118,
+    "highlights": [
+      "Accurate pulse output for digital RO PCB boards",
+      "1/4\" quick-thread inlet and outlet ports"
+    ]
+  },
+  {
+    "id": "AQ-SPR-003",
+    "name": "AquaPure 24V DC Brass Solenoid Valve (SV)",
+    "category": "spareParts",
+    "description": "Normally-closed 24V DC RO solenoid cutoff valve with pure copper coil and 1/4\" push-fit ports to stop reject water when tank is full.",
+    "retailPriceInr": 390.0,
+    "wholesalePriceInr": 190.0,
+    "imagePath": "assets/images/products/part_valve_smps.png",
+    "stockQuantity": 240,
+    "sku": "AP-SLV-24VDC",
+    "specBadge": "24V DC • NC Valve",
+    "warrantyMonths": 6,
+    "dealerMoq": 20,
+    "rating": 4.7,
+    "reviewCount": 342,
+    "highlights": [
+      "Low-heat copper coil rated for continuous 24V operation",
+      "Zero-leak Viton plunger seal up to 120 PSI"
+    ]
+  },
+  {
+    "id": "AQ-SPR-004",
+    "name": "AquaPure 24V 2.5A Heavy-Duty RO SMPS Adapter",
+    "category": "spareParts",
+    "description": "Surge-protected 24V DC 2.5A switched-mode power supply engineered for 75–100 GPD RO booster pumps, solenoid valves, and UV chokes.",
+    "retailPriceInr": 590.0,
+    "wholesalePriceInr": 310.0,
+    "imagePath": "assets/images/products/part_valve_smps.png",
+    "stockQuantity": 195,
+    "sku": "AP-SMP-24V25A",
+    "specBadge": "24V 2.5A • Surge Safe",
+    "warrantyMonths": 12,
+    "dealerMoq": 15,
+    "rating": 4.8,
+    "reviewCount": 389,
+    "highlights": [
+      "Wide 140V–300V AC input handles Indian voltage fluctuations",
+      "Moisture-sealed ABS casing with LED status indicator"
+    ]
+  },
+  {
+    "id": "AQ-SPR-005",
+    "name": "AquaPure 10\" Translucent Pre-Filter Housing + Wrench",
+    "category": "spareParts",
+    "description": "Heavy-duty food-grade SAN translucent 10-inch external pre-filter housing bowl with brass 1/4\" ports, double O-rings, wall clamp & spanner wrench.",
+    "retailPriceInr": 649.0,
+    "wholesalePriceInr": 340.0,
+    "imagePath": "assets/images/products/part_housing_fittings.png",
+    "stockQuantity": 150,
+    "sku": "AP-HSG-10TRN",
+    "specBadge": "10\" Bowl + Spanner",
+    "warrantyMonths": 12,
+    "dealerMoq": 10,
+    "rating": 4.8,
+    "reviewCount": 276,
+    "highlights": [
+      "Burst-tested up to 160 PSI for high-rise apartment lines",
+      "Translucent body lets you inspect sediment clogging visually"
+    ]
+  },
+  {
+    "id": "AQ-SPR-006",
+    "name": "AquaPure 20-Piece 1/4\" Push-Fit Elbow & Tee Pack",
+    "category": "spareParts",
+    "description": "Technician service pack of 20 NSF-grade 1/4-inch POM push-fit connectors (10 Elbows, 5 Tees, 5 Straight Unions) with locking collet clips.",
+    "retailPriceInr": 450.0,
+    "wholesalePriceInr": 210.0,
+    "imagePath": "assets/images/products/part_housing_fittings.png",
+    "stockQuantity": 320,
+    "sku": "AP-FIT-20PACK",
+    "specBadge": "20 Pcs • 1/4\" Push-Fit",
+    "warrantyMonths": 12,
+    "dealerMoq": 15,
+    "rating": 4.9,
+    "reviewCount": 264,
+    "highlights": [
+      "EPDM O-ring grip prevents weeping under 125 PSI booster flow",
+      "Essential technician & dealer installation kit"
+    ]
+  },
+  {
+    "id": "AQ-SPR-007",
+    "name": "AquaPure 12L Pressurized Under-Sink Storage Tank",
+    "category": "spareParts",
+    "description": "Food-grade butyl diaphragm 12-liter pressurized RO storage tank with epoxy-coated steel shell, stainless inlet stem, and 1/4\" tank ball valve.",
+    "retailPriceInr": 2690.0,
+    "wholesalePriceInr": 1790.0,
+    "imagePath": "assets/images/products/part_tank_faucet.png",
+    "stockQuantity": 37,
+    "sku": "AP-TNK-12LPR",
+    "specBadge": "12L • Pre-Charged 7 PSI",
+    "warrantyMonths": 12,
+    "dealerMoq": 5,
+    "rating": 4.8,
+    "reviewCount": 134,
+    "highlights": [
+      "Pre-pressurized at 7 PSI for strong sink faucet flow",
+      "Includes 1/4\" quick-connect tank shutoff ball valve"
+    ]
+  },
+  {
+    "id": "AQ-SPR-008",
+    "name": "AquaPure Chrome Long-Reach Gooseneck Faucet",
+    "category": "spareParts",
+    "description": "360-degree swivel polished chrome drinking water sink tap with ceramic disc quarter-turn lever for under-sink RO installations.",
+    "retailPriceInr": 890.0,
+    "wholesalePriceInr": 480.0,
+    "imagePath": "assets/images/products/part_tank_faucet.png",
+    "stockQuantity": 92,
+    "sku": "AP-FCT-CHR360",
+    "specBadge": "360° Swivel • Chrome",
+    "warrantyMonths": 12,
+    "dealerMoq": 10,
+    "rating": 4.7,
+    "reviewCount": 162,
+    "highlights": [
+      "Lead-free brass core with triple-layer chrome plating",
+      "Fits 12mm–25mm granite/steel sink mounting holes"
+    ]
+  },
+  {
+    "id": "AQ-SPR-009",
+    "name": "AquaPure High & Low Pressure Cutoff Switch Combo",
+    "category": "spareParts",
+    "description": "Paired LPS (Low Pressure Switch) and HPS (High Pressure Switch) set for dry-run protection and automated pressurized-tank shutoff.",
+    "retailPriceInr": 520.0,
+    "wholesalePriceInr": 260.0,
+    "imagePath": "assets/images/products/part_valve_smps.png",
+    "stockQuantity": 165,
+    "sku": "AP-SWT-LPHPS",
+    "specBadge": "LPS + HPS • 1/4\" QC",
+    "warrantyMonths": 6,
+    "dealerMoq": 15,
+    "rating": 4.6,
+    "reviewCount": 129,
+    "highlights": [
+      "Protects booster pump when overhead water supply runs dry",
+      "Rated 10A microswitch with spade terminals"
+    ]
+  },
+  {
+    "id": "AQ-SPR-010",
+    "name": "AquaPure 1812 RO Membrane Housing + FR 450",
+    "category": "spareParts",
+    "description": "Double-O-ring virgin polypropylene 1812 RO membrane housing bundled with a 450 cc Flow Restrictor (FR) and mounting clips.",
+    "retailPriceInr": 420.0,
+    "wholesalePriceInr": 205.0,
+    "imagePath": "assets/images/products/part_housing_fittings.png",
+    "stockQuantity": 215,
+    "sku": "AP-MHS-1812FR",
+    "specBadge": "1812 Housing + FR450",
+    "warrantyMonths": 12,
+    "dealerMoq": 20,
+    "rating": 4.7,
+    "reviewCount": 198,
+    "highlights": [
+      "Double O-ring cap eliminates cap-thread seepage",
+      "Includes 1x NRV elbow, 2x straight elbows & FR 450"
+    ]
+  }
+]
